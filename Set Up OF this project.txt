@@ -1,0 +1,26 @@
+About the Project :-->
+
+This project is about ordering online food from your favourite restaurants. 
+Anybody can create an account and order online. 
+You are free to to use this project for college or school purposes.
+Please note that this project is not made for business or commercial purposes.
+
+Set Up :--> 
+ 
+
+1:- Extract The Zip File 
+2:- Paste this File C-Drive:--> Xampp:--> htdocs:--> Paste 
+3:- Open Xampp Application 
+4:-- Start Apache & Mysql 
+5:-- Open Chrome & serach http://localhost/dashboard/
+6:-- click on phpMyadmin 
+7:-- click on new 
+8:-- create database online_rest
+9:-- click on SQL
+10:-- go project folder in sql folder open online_rest.sql file copy this code & paste in SQL 
+11:-- Open New Tab 
+12 :-- paste http://localhost/Restaurant-Management-System-in-PHP-main/ 
+
+
+
+
